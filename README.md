@@ -1,2 +1,2 @@
 # Cricket_Management
-A Core Java project demonstrating Object-Oriented Programming concepts such as Encapsulation, Inheritance, Polymorphism, and Abstraction through practical implementation.
+A Core Java-based Cricket Management System developed using Object-Oriented Programming (OOPS) principles. This project demonstrates Encapsulation, Inheritance, Polymorphism, and Abstraction through practical cricket player management operations.
